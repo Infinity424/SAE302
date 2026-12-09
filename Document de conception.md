@@ -8,7 +8,7 @@ L’objectif de notre application HookMe est de former les utilisateurs à se pr
 
 ### 2.1 Liste des activités :
 
-- activity_main : page principal de notre application de formation avec explication de ce que c'est le phishing.
+- Main_activity : page principal de notre application de formation avec explication de ce que c'est le phishing.
 - activity_profil : profil du joueur avec le suivie des scores et des cours effectuer.
 - activity_cours : page avec le cours sur le phishing.
 - activity_notion1 : page avec la notion n°1 de phishing avec son propre test.
@@ -124,7 +124,6 @@ Table jeu_reponse (le résultat de chaque question dans une partie)
 | partie_id (clé étrangère → jeu_partie.id) | INTEGER | Room |
 | jeu_question_id (clé étrangère → jeu_question.id) | INTEGER | activity_jeu (question jouée) |
 | points_obtenus | INTEGER | Calculé (points de la question ou 0) |
-
 
 ## 4\. Données échangées entre activités
 
