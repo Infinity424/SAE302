@@ -7,4 +7,50 @@
     android:layout_height="match_parent"
     tools:context=".CourseActivity">
 
+    <!-- Les boutons sont empilés verticalement (le design sera fait plus tard) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Button
+            android:id="@+id/btnNotion1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notion 1" />
+
+        <Button
+            android:id="@+id/btnNotion2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notion 2" />
+
+        <Button
+            android:id="@+id/btnNotion3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notion 3" />
+
+        <Button
+            android:id="@+id/btnNotion4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notion 4" />
+
+        <Button
+            android:id="@+id/btnExam"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Exam" />
+
+        <Button
+            android:id="@+id/btnRetour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Retour" />
+
+    </LinearLayout>
+
 </androidx.constraintlayout.widget.ConstraintLayout>

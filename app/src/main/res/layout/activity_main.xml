@@ -55,7 +55,7 @@
                 android:layout_weight="1" />
 
             <Button
-                android:id="@+id/button1"
+                android:id="@+id/btnCours"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -68,7 +68,7 @@
                 android:layout_weight="1" />
 
             <Button
-                android:id="@+id/button2"
+                android:id="@+id/btnJeu"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -81,7 +81,7 @@
                 android:layout_weight="1" />
 
             <ImageButton
-                android:id="@+id/imageButton4"
+                android:id="@+id/btnProfil"
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:layout_gravity="end|center_vertical"

@@ -1,6 +1,8 @@
 package com.sae302.hookme;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -15,6 +17,39 @@ public class CourseActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_course);
+
+
+        Button btnNotion1 = findViewById(R.id.btnNotion1);
+        Button btnNotion2 = findViewById(R.id.btnNotion2);
+        Button btnNotion3 = findViewById(R.id.btnNotion3);
+        Button btnNotion4 = findViewById(R.id.btnNotion4);
+        Button btnExam = findViewById(R.id.btnExam);
+        Button btnRetour = findViewById(R.id.btnRetour);
+
+
+        btnNotion1.setOnClickListener(v -> {
+            startActivity(new Intent(CourseActivity.this, Notion1Activity.class));
+        });
+        btnNotion2.setOnClickListener(v -> {
+            startActivity(new Intent(CourseActivity.this, Notion2Activity.class));
+        });
+        btnNotion3.setOnClickListener(v -> {
+            startActivity(new Intent(CourseActivity.this, Notion3Activity.class));
+        });
+        btnNotion4.setOnClickListener(v -> {
+            startActivity(new Intent(CourseActivity.this, Notion4Activity.class));
+        });
+
+
+        btnExam.setOnClickListener(v -> {
+            startActivity(new Intent(CourseActivity.this, ExamActivity.class));
+        });
+
+
+        btnRetour.setOnClickListener(v -> {
+            finish();
+        });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
