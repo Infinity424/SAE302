@@ -26,7 +26,7 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".NotionActivity"
+            android:name=".Notion1Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
@@ -35,6 +35,14 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".GameActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Notion3Activity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Notion4Activity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>
