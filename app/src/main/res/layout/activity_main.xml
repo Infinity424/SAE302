@@ -83,7 +83,7 @@
             <ImageButton
                 android:id="@+id/btnProfil"
                 android:layout_width="48dp"
-                android:layout_height="48dp"
+                android:layout_height="match_parent"
                 android:layout_gravity="end|center_vertical"
                 android:layout_marginEnd="12dp"
                 android:layout_weight="1"
@@ -98,10 +98,9 @@
                 android:layout_weight="1" />
         </LinearLayout>
 
-        <View
-            android:id="@+id/divider12"
+        <Space
             android:layout_width="match_parent"
-            android:layout_height="3dp" />
+            android:layout_height="wrap_content" />
 
     </LinearLayout>
 

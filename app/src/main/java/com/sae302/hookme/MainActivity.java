@@ -6,6 +6,7 @@ import android.widget.Button;
 import android.widget.ImageButton;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -23,6 +24,7 @@ public class MainActivity extends AppCompatActivity {
         Button btnJeu = findViewById(R.id.btnJeu);
         ImageButton btnProfil = findViewById(R.id.btnProfil);
 
+        AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
 
         btnCours.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, CourseActivity.class);
