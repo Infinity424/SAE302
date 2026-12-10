@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="hookme_bleu">#FF348BC9</color>
+    <color name="hookme_rouge">#FFE8302F</color>
+    <color name="hookme_gris">#FF333333</color>
 </resources>

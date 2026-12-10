@@ -3,7 +3,7 @@ package com.sae302.hookme;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
-import android.widget.ImageButton;
+import android.view.View;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
@@ -22,7 +22,7 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnCours = findViewById(R.id.btnCours);
         Button btnJeu = findViewById(R.id.btnJeu);
-        ImageButton btnProfil = findViewById(R.id.btnProfil);
+        View btnProfil = findViewById(R.id.btnProfil);
 
         AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
 
