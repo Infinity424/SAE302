@@ -7,49 +7,140 @@
     android:layout_height="match_parent"
     tools:context=".CourseActivity">
 
-    <!-- Les boutons sont empilés verticalement (le design sera fait plus tard) -->
     <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
         android:orientation="vertical"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <Button
-            android:id="@+id/btnNotion1"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Notion 1" />
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="5dp" />
 
-        <Button
-            android:id="@+id/btnNotion2"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Notion 2" />
+            android:orientation="horizontal">
 
-        <Button
-            android:id="@+id/btnNotion3"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Notion 3" />
+            <Space
+                android:layout_width="5dp"
+                android:layout_height="5dp" />
 
-        <Button
-            android:id="@+id/btnNotion4"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Notion 4" />
+            <Button
+                android:id="@+id/btnRetour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Retour" />
 
-        <Button
-            android:id="@+id/btnExam"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Exam" />
+            <ImageButton
+                android:id="@+id/btnProfil2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter"
+                android:src="@drawable/hookme_logo_transparent_v2" />
 
-        <Button
-            android:id="@+id/btnRetour"
-            android:layout_width="wrap_content"
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="5dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Retour" />
+            android:orientation="horizontal">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="125" />
+
+            <Button
+                android:id="@+id/btnNotion1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="100"
+                android:text="Notion 1" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="125" />
+
+            <Button
+                android:id="@+id/btnNotion2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="100"
+                android:text="Notion 2"
+                android:textAlignment="center" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="125" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="125" />
+
+            <Button
+                android:id="@+id/btnNotion3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="100"
+                android:text="Notion 3" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="125" />
+
+            <Button
+                android:id="@+id/btnNotion4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="100"
+                android:text="Notion 4" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="125" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="5dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <Space
+                android:layout_width="5dp"
+                android:layout_height="5dp" />
+
+            <Button
+                android:id="@+id/btnExam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Exam" />
+        </LinearLayout>
 
     </LinearLayout>
 

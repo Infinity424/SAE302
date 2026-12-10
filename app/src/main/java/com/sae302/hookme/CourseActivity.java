@@ -3,6 +3,7 @@ package com.sae302.hookme;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
+import android.widget.ImageButton;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -25,7 +26,7 @@ public class CourseActivity extends AppCompatActivity {
         Button btnNotion4 = findViewById(R.id.btnNotion4);
         Button btnExam = findViewById(R.id.btnExam);
         Button btnRetour = findViewById(R.id.btnRetour);
-
+        ImageButton imagebtnprofil = findViewById(R.id.btnProfil2);
 
         btnNotion1.setOnClickListener(v -> {
             startActivity(new Intent(CourseActivity.this, Notion1Activity.class));
@@ -45,6 +46,9 @@ public class CourseActivity extends AppCompatActivity {
             startActivity(new Intent(CourseActivity.this, ExamActivity.class));
         });
 
+        imagebtnprofil.setOnClickListener(v -> {
+            startActivity(new Intent(CourseActivity.this, ProfilActivity.class));
+        });
 
         btnRetour.setOnClickListener(v -> {
             finish();

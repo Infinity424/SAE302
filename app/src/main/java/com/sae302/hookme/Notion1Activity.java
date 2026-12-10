@@ -17,11 +17,11 @@ public class Notion1Activity extends AppCompatActivity {
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_notion1);
 
-
         Button btnRetour = findViewById(R.id.btnRetour);
         btnRetour.setOnClickListener(v -> {
             finish();
         });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
